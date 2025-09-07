@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for react-calendar nutrition integration */
+.nutrition-calendar {
+  width: 100% !important;
+  border: none !important;
+  font-family: inherit !important;
+}
+
+.nutrition-calendar .react-calendar__navigation {
+  display: flex;
+  height: 44px;
+  margin-bottom: 1em;
+}
+
+.nutrition-calendar .react-calendar__navigation button {
+  min-width: 44px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  color: #374151;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.nutrition-calendar .react-calendar__navigation button:hover {
+  background-color: #f3f4f6;
+}
+
+.nutrition-calendar .react-calendar__navigation button:disabled {
+  background-color: #f9fafb;
+  color: #9ca3af;
+}
+
+.nutrition-calendar .react-calendar__month-view__weekdays {
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.nutrition-calendar .react-calendar__month-view__weekdays__weekday {
+  padding: 0.5rem 0.25rem;
+}
+
+.nutrition-calendar .react-calendar__month-view__days__day {
+  min-height: 80px !important;
+  padding: 4px !important;
+  border-radius: 8px !important;
+  border: 2px solid transparent !important;
+  position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  font-size: 14px !important;
+  transition: all 0.2s ease !important;
+}
+
+.nutrition-calendar .react-calendar__month-view__days__day:hover {
+  transform: scale(1.05) !important;
+}
+
+.nutrition-calendar .react-calendar__month-view__days__day--neighboringMonth {
+  color: #d1d5db !important;
+}
+
+/* Calorie-based background colors */
+.nutrition-calendar .calorie-no-data {
+  background-color: #f3f4f6 !important;
+}
+
+.nutrition-calendar .calorie-low-calories {
+  background-color: #fee2e2 !important;
+}
+
+.nutrition-calendar .calorie-medium-low-calories {
+  background-color: #fef3c7 !important;
+}
+
+.nutrition-calendar .calorie-good-calories {
+  background-color: #d1fae5 !important;
+}
+
+.nutrition-calendar .calorie-high-calories {
+  background-color: #dbeafe !important;
+}
+
+.nutrition-calendar .calorie-very-high-calories {
+  background-color: #e0e7ff !important;
+}
+
+/* Selected date styling */
+.nutrition-calendar .selected-date {
+  border-color: #3b82f6 !important;
+  ring: 2px !important;
+  ring-color: #93c5fd !important;
+}
+
+/* Today styling */
+.nutrition-calendar .today-date::after {
+  content: '';
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 8px;
+  height: 8px;
+  background-color: #f97316;
+  border-radius: 50%;
+}
+
+/* Tile content styling */
+.nutrition-calendar .tile-content {
+  margin-top: 2px;
+  font-size: 10px;
+  line-height: 1.2;
+}
+
+.nutrition-calendar .tile-content .calories {
+  font-weight: 600;
+  color: #374151;
+}
+
+.nutrition-calendar .tile-content .macros {
+  color: #6b7280;
+  font-size: 9px;
+  margin-top: 1px;
+}
